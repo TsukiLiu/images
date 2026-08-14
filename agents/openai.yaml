@@ -1,0 +1,7 @@
+interface:
+  display_name: "生图"
+  short_description: "买家秀与姿势图提示词统一入口，首句分流"
+  default_prompt: "Use $生图 with first sentence 买家秀 or 姿势图 to generate Chinese positive and negative prompts."
+
+policy:
+  allow_implicit_invocation: true
